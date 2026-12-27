@@ -1,5 +1,14 @@
 # @ktarmyshov/npm-typescript-template
 
+## 0.1.8
+
+### Patch Changes
+
+- 528757a: dependabot: dependency updates for PR #153
+- b592390: dependabot: dependency updates for PR #155
+- 2e4d53f: dependabot: dependency updates for PR #156
+- 4e05b05: dependabot: dependency updates for PR #157
+
 ## 0.1.7
 
 ### Patch Changes
